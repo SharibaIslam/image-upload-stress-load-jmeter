@@ -1,0 +1,24 @@
+selfie,nid
+ec_profile_picture_4168290429.PNG,8.PNG
+
+
+IDTP:
+NO blocker/highest functionality issue exists.
+-Happy path is also ok
+-Have some improvements.
+-Have some UI issues.
+
+E-KYC:
+Have one blocker issue and some other issues that we are checking.
+-Happy path is ok(Without that one scenario)
+-Have some improvements.
+-Have some UI issues.
+
+NoboPay Existing Features:
+-All existing features are working as expected.
+
+NoboPay Affairs Report:
+-An affairs report portal is also introduced for NP and working all ok at local environment.
+
+Issue List:
+https://docs.google.com/spreadsheets/d/1FEhXeepFe0DP-JAjgKOvX3Y-phEqbLk1Hr0Sqd04NWk/edit#gid=0

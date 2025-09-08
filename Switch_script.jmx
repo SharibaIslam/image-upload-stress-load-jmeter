@@ -1,0 +1,601 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jmeterTestPlan version="1.2" properties="4.0" jmeter="4.0 r1823414">
+  <hashTree>
+    <TestPlan guiclass="TestPlanGui" testclass="TestPlan" testname="Test Plan" enabled="true">
+      <stringProp name="TestPlan.comments"></stringProp>
+      <boolProp name="TestPlan.functional_mode">false</boolProp>
+      <boolProp name="TestPlan.tearDown_on_shutdown">true</boolProp>
+      <boolProp name="TestPlan.serialize_threadgroups">false</boolProp>
+      <elementProp name="TestPlan.user_defined_variables" elementType="Arguments" guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+        <collectionProp name="Arguments.arguments"/>
+      </elementProp>
+      <stringProp name="TestPlan.user_define_classpath"></stringProp>
+    </TestPlan>
+    <hashTree>
+      <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="Thread Group" enabled="true">
+        <stringProp name="ThreadGroup.on_sample_error">continue</stringProp>
+        <elementProp name="ThreadGroup.main_controller" elementType="LoopController" guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller" enabled="true">
+          <boolProp name="LoopController.continue_forever">false</boolProp>
+          <stringProp name="LoopController.loops">1</stringProp>
+        </elementProp>
+        <stringProp name="ThreadGroup.num_threads">1</stringProp>
+        <stringProp name="ThreadGroup.ramp_time"></stringProp>
+        <boolProp name="ThreadGroup.scheduler">false</boolProp>
+        <stringProp name="ThreadGroup.duration"></stringProp>
+        <stringProp name="ThreadGroup.delay"></stringProp>
+      </ThreadGroup>
+      <hashTree>
+        <ConfigTestElement guiclass="HttpDefaultsGui" testclass="ConfigTestElement" testname="HTTP Request Defaults" enabled="true">
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments" guiclass="HTTPArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
+            <collectionProp name="Arguments.arguments"/>
+          </elementProp>
+          <stringProp name="HTTPSampler.domain">192.168.168.43</stringProp>
+          <stringProp name="HTTPSampler.port">7070</stringProp>
+          <stringProp name="HTTPSampler.protocol"></stringProp>
+          <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+          <stringProp name="HTTPSampler.path">/proSw/rest/apiv2/switch/do/payment</stringProp>
+          <stringProp name="HTTPSampler.concurrentPool">6</stringProp>
+          <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+          <stringProp name="HTTPSampler.response_timeout"></stringProp>
+        </ConfigTestElement>
+        <hashTree/>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Registration user" enabled="true">
+          <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+            <collectionProp name="Arguments.arguments">
+              <elementProp name="" elementType="HTTPArgument">
+                <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                <stringProp name="Argument.value">{&#xd;
+&quot;requestAgent&quot;:&quot;WEB&quot;,&#xd;
+&quot;fullName&quot;:&quot;Local Test RBL user&quot;,&#xd;
+&quot;email&quot;:&quot;&quot;,&#xd;
+&quot;pin&quot;:&quot;2468&quot;,&#xd;
+&quot;userPin&quot;:&quot;2468&quot;,&#xd;
+&quot;userWallet&quot;:&quot;&quot;,&#xd;
+&quot;generatedPin&quot;:true,&#xd;
+&quot;userPinEntered&quot;:false,&#xd;
+&quot;hasInitialDeposit&quot;:false,&#xd;
+&quot;registerLogId&quot;:0,&#xd;
+&quot;userType&quot;:&quot;${type}&quot;,&#xd;
+&quot;fatherName&quot;:&quot;&quot;,&#xd;
+&quot;motherName&quot;:&quot;&quot;,&#xd;
+&quot;birthday&quot;:&quot;&quot;,&#xd;
+&quot;gender&quot;:&quot;&quot;,&#xd;
+&quot;mobilePhone&quot;:&quot;${__V(0150${__Random(0000000,9999999)})}&quot;,&#xd;
+&quot;accountNumber&quot;:&quot;&quot;,&#xd;
+&quot;occupation&quot;:&quot;&quot;,&#xd;
+&quot;addressOffice&quot;:&quot;Banani&quot;,&#xd;
+&quot;villageAreaOffice&quot;:&quot;Dhaka&quot;,&#xd;
+&quot;psThanaOffice&quot;:&quot;545&quot;,&#xd;
+&quot;districtOffice&quot;:&quot;19&quot;,&#xd;
+&quot;unionOffice&quot;:&quot;&quot;,&#xd;
+&quot;postCodeOffice&quot;:&quot;&quot;,&#xd;
+&quot;addressPresent&quot;:&quot;Banani&quot;,&#xd;
+&quot;villageAreaPresent&quot;:&quot;Dhaka&quot;,&#xd;
+&quot;psThanaPresent&quot;:&quot;538&quot;,&#xd;
+&quot;districtPresent&quot;:&quot;19&quot;,&#xd;
+&quot;unionPresent&quot;:&quot;&quot;,&#xd;
+&quot;postCodePresent&quot;:&quot;&quot;,&#xd;
+&quot;addressPermanent&quot;:&quot;&quot;,&#xd;
+&quot;villageAreaPermanent&quot;:&quot;&quot;,&#xd;
+&quot;psThanaPermanent&quot;:&quot;&quot;,&#xd;
+&quot;districtPermanent&quot;:&quot;&quot;,&#xd;
+&quot;unionPermanent&quot;:&quot;&quot;,&#xd;
+&quot;postCodePermanent&quot;:&quot;&quot;,&#xd;
+&quot;nameIntroducer&quot;:&quot;&quot;,&#xd;
+&quot;mobileNumberIntroducer&quot;:&quot;&quot;,&#xd;
+&quot;photographUrl&quot;:&quot;&quot;,&#xd;
+&quot;fileUrl&quot;:&quot;&quot;,&#xd;
+&quot;fileIdNumber&quot;:&quot;&quot;,&#xd;
+&quot;orgAgentAc&quot;:&quot;&quot;,&#xd;
+&quot;assignedBank&quot;:&quot;&quot;,&#xd;
+&quot;bankName&quot;:&quot;${bank}&quot;,&#xd;
+&quot;branchName&quot;:&quot;&quot;,&#xd;
+&quot;status&quot;:&quot;8&quot;,&#xd;
+&quot;distributorBankName&quot;:&quot;&quot;,&#xd;
+&quot;distributorWallet&quot;:&quot;${distributorWallet}&quot;,&#xd;
+&quot;srWallet&quot;:&quot;&quot;,&#xd;
+&quot;nameOfProprietor&quot;:&quot;&quot;,&#xd;
+&quot;businessTerritoryId&quot;:&quot;68&quot;,&#xd;
+&quot;businessRegionId&quot;:&quot;15&quot;,&#xd;
+&quot;businessAreaId&quot;:&quot;1&quot;,&#xd;
+&quot;introducerRelation&quot;:&quot;&quot;,&#xd;
+&quot;tradeLicenseNumber&quot;:&quot;&quot;,&#xd;
+&quot;tradeLicenseAuthority&quot;:&quot;&quot;,&#xd;
+&quot;taxId&quot;:&quot;&quot;,&#xd;
+&quot;txnProfileId&quot;:&quot;10&quot;,&#xd;
+&quot;alternate_mobile_no&quot;:&quot;&quot;,&#xd;
+&quot;nominee_age&quot;:0,&#xd;
+&quot;merchantWallet&quot;:&quot;&quot;,&#xd;
+&quot;disableSMS&quot;:false,&#xd;
+&quot;disableAgentSMS&quot;:false&#xd;
+	&#xd;
+}</stringProp>
+                <stringProp name="Argument.metadata">=</stringProp>
+              </elementProp>
+            </collectionProp>
+          </elementProp>
+          <stringProp name="HTTPSampler.domain"></stringProp>
+          <stringProp name="HTTPSampler.port"></stringProp>
+          <stringProp name="HTTPSampler.protocol"></stringProp>
+          <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+          <stringProp name="HTTPSampler.path">/proSw/rest/apiv2/switch/register</stringProp>
+          <stringProp name="HTTPSampler.method">POST</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+          <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+          <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+          <stringProp name="HTTPSampler.response_timeout"></stringProp>
+        </HTTPSamplerProxy>
+        <hashTree>
+          <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="registrationUser" enabled="true">
+            <stringProp name="filename">registrationall.csv</stringProp>
+            <stringProp name="fileEncoding"></stringProp>
+            <stringProp name="variableNames">type,bank,distributorWallet</stringProp>
+            <boolProp name="ignoreFirstLine">false</boolProp>
+            <stringProp name="delimiter">,</stringProp>
+            <boolProp name="quotedData">false</boolProp>
+            <boolProp name="recycle">true</boolProp>
+            <boolProp name="stopThread">false</boolProp>
+            <stringProp name="shareMode">shareMode.thread</stringProp>
+          </CSVDataSet>
+          <hashTree/>
+        </hashTree>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Registration Customer" enabled="true">
+          <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+            <collectionProp name="Arguments.arguments">
+              <elementProp name="" elementType="HTTPArgument">
+                <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                <stringProp name="Argument.value">{&#xd;
+&quot;mobilePhone&quot;:&quot;${__V(0150${__Random(0000000,9999999)})}&quot;,&#xd;
+&quot;fullName&quot;:&quot;Test Non RBL Customer tusi&quot;,&#xd;
+&quot;userWallet&quot;:&quot;&quot;,&#xd;
+&quot;agentAc&quot;:&quot;${agentAcc}&quot;,&#xd;
+&quot;bankName&quot;:&quot;${bank}&quot;,&#xd;
+&quot;agentBank&quot;:&quot;&quot;, &#xd;
+&quot;amount&quot;:0,&#xd;
+&quot;hasInitialDeposit&quot;:false,&#xd;
+&quot;birthday&quot;:&quot;10/08/1999&quot;,&#xd;
+&quot;villageAreaIntroducer&quot;:&quot;AAA&quot;,&#xd;
+&quot;addressIntroducer&quot;:&quot;AAA&quot;,&#xd;
+&quot;districtPermanent&quot;:&quot;19&quot;,&#xd;
+&quot;villageAreaOffice&quot;:&quot;&quot;,&#xd;
+&quot;psThanaPresent&quot;:&quot;138&quot;,&#xd;
+&quot;villageAreaPresent&quot;:&quot;BUET&quot;,&#xd;
+&quot;districtPresent&quot;:&quot;19&quot;,&#xd;
+&quot;psThanaPermanent&quot;:&quot;138&quot;,&#xd;
+&quot;psThanaIntroducer&quot;:&quot;9&quot;,&#xd;
+&quot;purposeOfTransaction&quot;:&quot;Personal&quot;,&#xd;
+&quot;postCodeOffice&quot;:&quot;&quot;,&#xd;
+&quot;userType&quot;:&quot;Unbanked&quot;,&#xd;
+&quot;accountNumber&quot;:&quot;&quot;,&#xd;
+&quot;occupationIntroducer&quot;:&quot;&quot;,&#xd;
+&quot;postCodePermanent&quot;:&quot;1206&quot;,&#xd;
+&quot;mobileNumberIntroducer&quot;:&quot;016314347558&quot;,&#xd;
+&quot;gender&quot;:1,&#xd;
+&quot;postCodeIntroducer&quot;:&quot;&quot;,&#xd;
+&quot;districtOffice&quot;:&quot;0&quot;,&#xd;
+&quot;postCodePresent&quot;:&quot;1206&quot;,&#xd;
+&quot;addressPresent&quot;:&quot;Dhaka&quot;,&#xd;
+&quot;fileType&quot;:&quot;National Id&quot;,&#xd;
+&quot;occupation&quot;:&quot;Engineer&quot;,&#xd;
+&quot;motherName&quot;:&quot;ma&quot;,&#xd;
+&quot;psThanaOffice&quot;:&quot;0&quot;,&#xd;
+&quot;nameIntroducer&quot;:&quot;&quot;,&#xd;
+&quot;addressPermanent&quot;:&quot;&quot;,&#xd;
+&quot;fileUrl&quot;:&quot;&quot;,&#xd;
+&quot;requestAgent&quot;:&quot;WEB&quot;,&#xd;
+&quot;districtIntroducer&quot;:&quot;2&quot;,&#xd;
+&quot;photographUrl&quot;:&quot;&quot;,&#xd;
+&quot;pin&quot;:&quot;2468&quot;,&#xd;
+&quot;fileIdNumber&quot;:&quot;2541856375&quot;,&#xd;
+&quot;email&quot;:&quot;dev@gmail.com&quot;,&#xd;
+&quot;addressOffice&quot;:&quot;&quot;,&#xd;
+&quot;branchName&quot;:&quot;&quot;,&#xd;
+&quot;generatedPin&quot;:true, &#xd;
+&quot;fatherName&quot;:&quot;baba&quot;,&#xd;
+&quot;villageAreaPermanent&quot;:&quot;Dhaka&quot;&#xd;
+}</stringProp>
+                <stringProp name="Argument.metadata">=</stringProp>
+              </elementProp>
+            </collectionProp>
+          </elementProp>
+          <stringProp name="HTTPSampler.domain"></stringProp>
+          <stringProp name="HTTPSampler.port"></stringProp>
+          <stringProp name="HTTPSampler.protocol"></stringProp>
+          <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+          <stringProp name="HTTPSampler.path">/proSw/rest/apiv2/switch/register</stringProp>
+          <stringProp name="HTTPSampler.method">POST</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+          <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+          <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+          <stringProp name="HTTPSampler.response_timeout"></stringProp>
+        </HTTPSamplerProxy>
+        <hashTree>
+          <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CSV Data Set Config" enabled="true">
+            <stringProp name="filename">registrationcustomer.csv</stringProp>
+            <stringProp name="fileEncoding"></stringProp>
+            <stringProp name="variableNames">customerMobile,agentAcc,bank</stringProp>
+            <boolProp name="ignoreFirstLine">false</boolProp>
+            <stringProp name="delimiter">,</stringProp>
+            <boolProp name="quotedData">false</boolProp>
+            <boolProp name="recycle">true</boolProp>
+            <boolProp name="stopThread">false</boolProp>
+            <stringProp name="shareMode">shareMode.thread</stringProp>
+          </CSVDataSet>
+          <hashTree/>
+        </hashTree>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="P2P" enabled="true">
+          <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+            <collectionProp name="Arguments.arguments">
+              <elementProp name="" elementType="HTTPArgument">
+                <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                <stringProp name="Argument.value">{&#xd;
+&quot;fromAc&quot;:&quot;${p2pFrom}&quot;, &#xd;
+&quot;pin&quot;: &quot;2468&quot;, &#xd;
+&quot;toAc&quot;:&quot;${p2pTo}&quot;, &#xd;
+&quot;amount&quot;:60,&#xd;
+&quot;trnxCode&quot;:&quot;1201&quot;,&#xd;
+&quot;channel&quot;:&quot;ussd&quot;&#xd;
+}</stringProp>
+                <stringProp name="Argument.metadata">=</stringProp>
+              </elementProp>
+            </collectionProp>
+          </elementProp>
+          <stringProp name="HTTPSampler.domain">192.168.168.43</stringProp>
+          <stringProp name="HTTPSampler.port">7070</stringProp>
+          <stringProp name="HTTPSampler.protocol"></stringProp>
+          <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+          <stringProp name="HTTPSampler.path">/proSw/rest/apiv2/switch/do/payment</stringProp>
+          <stringProp name="HTTPSampler.method">POST</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+          <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+          <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+          <stringProp name="HTTPSampler.response_timeout"></stringProp>
+        </HTTPSamplerProxy>
+        <hashTree>
+          <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="P2P" enabled="true">
+            <stringProp name="filename">p2p.csv</stringProp>
+            <stringProp name="fileEncoding"></stringProp>
+            <stringProp name="variableNames">p2pFrom,p2pTo</stringProp>
+            <boolProp name="ignoreFirstLine">false</boolProp>
+            <stringProp name="delimiter">,</stringProp>
+            <boolProp name="quotedData">false</boolProp>
+            <boolProp name="recycle">true</boolProp>
+            <boolProp name="stopThread">false</boolProp>
+            <stringProp name="shareMode">shareMode.thread</stringProp>
+          </CSVDataSet>
+          <hashTree/>
+        </hashTree>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="P2B" enabled="true">
+          <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+            <collectionProp name="Arguments.arguments">
+              <elementProp name="" elementType="HTTPArgument">
+                <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                <stringProp name="Argument.value">{&#xd;
+&quot;fromAc&quot;:&quot;${p2bFrom}&quot;, &#xd;
+&quot;pin&quot;: &quot;2468&quot;, &#xd;
+&quot;toAc&quot;:&quot;${p2bTo}&quot;, &#xd;
+&quot;amount&quot;:30,&#xd;
+&quot;trnxCode&quot;:&quot;1202&quot;,&#xd;
+&quot;customerRefId&quot;:&quot;&quot; ,&#xd;
+&quot;channel&quot;:&quot;ussd&quot;&#xd;
+}</stringProp>
+                <stringProp name="Argument.metadata">=</stringProp>
+              </elementProp>
+            </collectionProp>
+          </elementProp>
+          <stringProp name="HTTPSampler.domain"></stringProp>
+          <stringProp name="HTTPSampler.port"></stringProp>
+          <stringProp name="HTTPSampler.protocol"></stringProp>
+          <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+          <stringProp name="HTTPSampler.path"></stringProp>
+          <stringProp name="HTTPSampler.method">POST</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+          <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+          <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+          <stringProp name="HTTPSampler.response_timeout"></stringProp>
+        </HTTPSamplerProxy>
+        <hashTree>
+          <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="p2bDataSet" enabled="true">
+            <stringProp name="filename">p2b.csv</stringProp>
+            <stringProp name="fileEncoding"></stringProp>
+            <stringProp name="variableNames">p2bFrom,p2bTo</stringProp>
+            <boolProp name="ignoreFirstLine">false</boolProp>
+            <stringProp name="delimiter">,</stringProp>
+            <boolProp name="quotedData">false</boolProp>
+            <boolProp name="recycle">true</boolProp>
+            <boolProp name="stopThread">false</boolProp>
+            <stringProp name="shareMode">shareMode.thread</stringProp>
+          </CSVDataSet>
+          <hashTree/>
+        </hashTree>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Withdraw" enabled="true">
+          <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+            <collectionProp name="Arguments.arguments">
+              <elementProp name="" elementType="HTTPArgument">
+                <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                <stringProp name="Argument.value">{&#xd;
+&quot;fromAc&quot;:&quot;${withdrawFrom}&quot;, &#xd;
+&quot;pin&quot;: &quot;2468&quot;, &#xd;
+&quot;toAc&quot;:&quot;${withdrawTo}&quot;, &#xd;
+&quot;amount&quot;:60,&#xd;
+&quot;trnxCode&quot;:&quot;11&quot;,&#xd;
+&quot;channel&quot;:&quot;ussd&quot;&#xd;
+}</stringProp>
+                <stringProp name="Argument.metadata">=</stringProp>
+              </elementProp>
+            </collectionProp>
+          </elementProp>
+          <stringProp name="HTTPSampler.domain"></stringProp>
+          <stringProp name="HTTPSampler.port"></stringProp>
+          <stringProp name="HTTPSampler.protocol"></stringProp>
+          <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+          <stringProp name="HTTPSampler.path"></stringProp>
+          <stringProp name="HTTPSampler.method">POST</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+          <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+          <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+          <stringProp name="HTTPSampler.response_timeout"></stringProp>
+        </HTTPSamplerProxy>
+        <hashTree>
+          <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="WithdrawConfig" enabled="true">
+            <stringProp name="filename">withdraw.csv</stringProp>
+            <stringProp name="fileEncoding"></stringProp>
+            <stringProp name="variableNames">withdrawFrom,withdrawTo</stringProp>
+            <boolProp name="ignoreFirstLine">false</boolProp>
+            <stringProp name="delimiter">,</stringProp>
+            <boolProp name="quotedData">false</boolProp>
+            <boolProp name="recycle">true</boolProp>
+            <boolProp name="stopThread">false</boolProp>
+            <stringProp name="shareMode">shareMode.thread</stringProp>
+          </CSVDataSet>
+          <hashTree/>
+        </hashTree>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Deposit" enabled="true">
+          <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+            <collectionProp name="Arguments.arguments">
+              <elementProp name="" elementType="HTTPArgument">
+                <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                <stringProp name="Argument.value">{&#xd;
+&quot;fromAc&quot;:&quot;${depositFrom}&quot;, &#xd;
+&quot;pin&quot;: &quot;2468&quot;, &#xd;
+&quot;toAc&quot;:&quot;${depositTo&quot;}, &#xd;
+&quot;amount&quot;:52,&#xd;
+&quot;trnxCode&quot;:&quot;10&quot;,&#xd;
+&quot;channel&quot;:&quot;ussd&quot;&#xd;
+}</stringProp>
+                <stringProp name="Argument.metadata">=</stringProp>
+              </elementProp>
+            </collectionProp>
+          </elementProp>
+          <stringProp name="HTTPSampler.domain"></stringProp>
+          <stringProp name="HTTPSampler.port"></stringProp>
+          <stringProp name="HTTPSampler.protocol"></stringProp>
+          <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+          <stringProp name="HTTPSampler.path"></stringProp>
+          <stringProp name="HTTPSampler.method">POST</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+          <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+          <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+          <stringProp name="HTTPSampler.response_timeout"></stringProp>
+        </HTTPSamplerProxy>
+        <hashTree>
+          <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="Deposit" enabled="true">
+            <stringProp name="filename">agentdeposit.csv</stringProp>
+            <stringProp name="fileEncoding"></stringProp>
+            <stringProp name="variableNames">depositFrom,depositTo</stringProp>
+            <boolProp name="ignoreFirstLine">false</boolProp>
+            <stringProp name="delimiter">,</stringProp>
+            <boolProp name="quotedData">false</boolProp>
+            <boolProp name="recycle">true</boolProp>
+            <boolProp name="stopThread">false</boolProp>
+            <stringProp name="shareMode">shareMode.thread</stringProp>
+          </CSVDataSet>
+          <hashTree/>
+        </hashTree>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="A2B" enabled="true">
+          <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+            <collectionProp name="Arguments.arguments">
+              <elementProp name="" elementType="HTTPArgument">
+                <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                <stringProp name="Argument.value">{&#xd;
+&quot;fromAc&quot;:&quot;${a2bFrom}&quot;, &#xd;
+&quot;pin&quot;: &quot;2468&quot;, &#xd;
+&quot;toAc&quot;:&quot;${a2bTo}&quot;, &#xd;
+&quot;externalCustomer&quot;:&quot;01631434751&quot;,&#xd;
+&quot;amount&quot;:20,&#xd;
+&quot;trnxCode&quot;:&quot;107&quot;,&#xd;
+&quot;channel&quot;:&quot;ussd&quot;&#xd;
+}</stringProp>
+                <stringProp name="Argument.metadata">=</stringProp>
+              </elementProp>
+            </collectionProp>
+          </elementProp>
+          <stringProp name="HTTPSampler.domain"></stringProp>
+          <stringProp name="HTTPSampler.port"></stringProp>
+          <stringProp name="HTTPSampler.protocol"></stringProp>
+          <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+          <stringProp name="HTTPSampler.path"></stringProp>
+          <stringProp name="HTTPSampler.method">POST</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+          <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+          <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+          <stringProp name="HTTPSampler.response_timeout"></stringProp>
+        </HTTPSamplerProxy>
+        <hashTree>
+          <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="a2b" enabled="true">
+            <stringProp name="filename">a2b.csv</stringProp>
+            <stringProp name="fileEncoding"></stringProp>
+            <stringProp name="variableNames">a2bFrom,a2bTo</stringProp>
+            <boolProp name="ignoreFirstLine">false</boolProp>
+            <stringProp name="delimiter">,</stringProp>
+            <boolProp name="quotedData">false</boolProp>
+            <boolProp name="recycle">true</boolProp>
+            <boolProp name="stopThread">false</boolProp>
+            <stringProp name="shareMode">shareMode.thread</stringProp>
+          </CSVDataSet>
+          <hashTree/>
+        </hashTree>
+        <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="Bulk Disburse" enabled="true">
+          <boolProp name="HTTPSampler.postBodyRaw">true</boolProp>
+          <elementProp name="HTTPsampler.Arguments" elementType="Arguments">
+            <collectionProp name="Arguments.arguments">
+              <elementProp name="" elementType="HTTPArgument">
+                <boolProp name="HTTPArgument.always_encode">false</boolProp>
+                <stringProp name="Argument.value">{&#xd;
+&quot;fromAc&quot;:&quot;${bulkFrom}&quot;, &#xd;
+&quot;pin&quot;: &quot;2468&quot;, &#xd;
+&quot;toAc&quot;:&quot;${bulkTo}&quot;, &#xd;
+&quot;amount&quot;:60,&#xd;
+&quot;trnxCode&quot;:&quot;106&quot;,&#xd;
+&quot;channel&quot;:&quot;ussd&quot;&#xd;
+}&#xd;
+</stringProp>
+                <stringProp name="Argument.metadata">=</stringProp>
+              </elementProp>
+            </collectionProp>
+          </elementProp>
+          <stringProp name="HTTPSampler.domain"></stringProp>
+          <stringProp name="HTTPSampler.port"></stringProp>
+          <stringProp name="HTTPSampler.protocol"></stringProp>
+          <stringProp name="HTTPSampler.contentEncoding"></stringProp>
+          <stringProp name="HTTPSampler.path"></stringProp>
+          <stringProp name="HTTPSampler.method">POST</stringProp>
+          <boolProp name="HTTPSampler.follow_redirects">true</boolProp>
+          <boolProp name="HTTPSampler.auto_redirects">false</boolProp>
+          <boolProp name="HTTPSampler.use_keepalive">true</boolProp>
+          <boolProp name="HTTPSampler.DO_MULTIPART_POST">false</boolProp>
+          <stringProp name="HTTPSampler.embedded_url_re"></stringProp>
+          <stringProp name="HTTPSampler.connect_timeout"></stringProp>
+          <stringProp name="HTTPSampler.response_timeout"></stringProp>
+        </HTTPSamplerProxy>
+        <hashTree>
+          <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="bulkdisburse" enabled="true">
+            <stringProp name="filename">bulk.csv</stringProp>
+            <stringProp name="fileEncoding"></stringProp>
+            <stringProp name="variableNames">bulkFrom,bulkTo</stringProp>
+            <boolProp name="ignoreFirstLine">false</boolProp>
+            <stringProp name="delimiter">,</stringProp>
+            <boolProp name="quotedData">false</boolProp>
+            <boolProp name="recycle">true</boolProp>
+            <boolProp name="stopThread">false</boolProp>
+            <stringProp name="shareMode">shareMode.thread</stringProp>
+          </CSVDataSet>
+          <hashTree/>
+        </hashTree>
+        <ResultCollector guiclass="ViewResultsFullVisualizer" testclass="ResultCollector" testname="View Results Tree" enabled="true">
+          <boolProp name="ResultCollector.error_logging">false</boolProp>
+          <objProp>
+            <name>saveConfig</name>
+            <value class="SampleSaveConfiguration">
+              <time>true</time>
+              <latency>true</latency>
+              <timestamp>true</timestamp>
+              <success>true</success>
+              <label>true</label>
+              <code>true</code>
+              <message>true</message>
+              <threadName>true</threadName>
+              <dataType>true</dataType>
+              <encoding>false</encoding>
+              <assertions>true</assertions>
+              <subresults>true</subresults>
+              <responseData>false</responseData>
+              <samplerData>false</samplerData>
+              <xml>false</xml>
+              <fieldNames>true</fieldNames>
+              <responseHeaders>false</responseHeaders>
+              <requestHeaders>false</requestHeaders>
+              <responseDataOnError>false</responseDataOnError>
+              <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+              <assertionsResultsToSave>0</assertionsResultsToSave>
+              <bytes>true</bytes>
+              <sentBytes>true</sentBytes>
+              <threadCounts>true</threadCounts>
+              <idleTime>true</idleTime>
+              <connectTime>true</connectTime>
+            </value>
+          </objProp>
+          <stringProp name="filename"></stringProp>
+        </ResultCollector>
+        <hashTree/>
+        <ResultCollector guiclass="TableVisualizer" testclass="ResultCollector" testname="View Results in Table" enabled="true">
+          <boolProp name="ResultCollector.error_logging">false</boolProp>
+          <objProp>
+            <name>saveConfig</name>
+            <value class="SampleSaveConfiguration">
+              <time>true</time>
+              <latency>true</latency>
+              <timestamp>true</timestamp>
+              <success>true</success>
+              <label>true</label>
+              <code>true</code>
+              <message>true</message>
+              <threadName>true</threadName>
+              <dataType>true</dataType>
+              <encoding>false</encoding>
+              <assertions>true</assertions>
+              <subresults>true</subresults>
+              <responseData>false</responseData>
+              <samplerData>false</samplerData>
+              <xml>false</xml>
+              <fieldNames>true</fieldNames>
+              <responseHeaders>false</responseHeaders>
+              <requestHeaders>false</requestHeaders>
+              <responseDataOnError>false</responseDataOnError>
+              <saveAssertionResultsFailureMessage>true</saveAssertionResultsFailureMessage>
+              <assertionsResultsToSave>0</assertionsResultsToSave>
+              <bytes>true</bytes>
+              <sentBytes>true</sentBytes>
+              <threadCounts>true</threadCounts>
+              <idleTime>true</idleTime>
+              <connectTime>true</connectTime>
+            </value>
+          </objProp>
+          <stringProp name="filename"></stringProp>
+        </ResultCollector>
+        <hashTree/>
+        <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="HTTP Header Manager" enabled="true">
+          <collectionProp name="HeaderManager.headers">
+            <elementProp name="" elementType="Header">
+              <stringProp name="Header.name">Content-Type</stringProp>
+              <stringProp name="Header.value">application/json</stringProp>
+            </elementProp>
+            <elementProp name="" elementType="Header">
+              <stringProp name="Header.name">Authorization</stringProp>
+              <stringProp name="Header.value">Basic c2FsbWFuOjY1NDMyMQ==</stringProp>
+            </elementProp>
+          </collectionProp>
+        </HeaderManager>
+        <hashTree/>
+      </hashTree>
+    </hashTree>
+  </hashTree>
+</jmeterTestPlan>

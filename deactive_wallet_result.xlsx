@@ -1,0 +1,9 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1651869035048,129,barear tokn get,200,OK,Thread Group 1-1,text,true,,2348,407,1,1,http://10.9.0.77:4433/auth/realms/nobopay_wallet_holder/protocol/openid-connect/token,129,0,48
+1651869035178,22,get id_01800520022,200,OK,Thread Group 1-1,text,true,,970,1925,1,1,http://10.9.0.77:4433/auth/admin/realms/nobopay_wallet_holder/users?username=01800520022,22,0,0
+1651869035203,0,Debug Sampler,200,OK,Thread Group 1-1,text,true,,24049,0,1,1,null,0,0,0
+1651869035203,20,2cec49be-b534-49e4-9ce3-e73dc7c9b3a8,204,No Content,Thread Group 1-1,,true,,253,2022,1,1,http://10.9.0.77:4433/auth/admin/realms/nobopay_wallet_holder/users/2cec49be-b534-49e4-9ce3-e73dc7c9b3a8,0,0,0
+1651869037550,89,barear tokn get,200,OK,Thread Group 1-2,text,true,,2348,407,1,1,http://10.9.0.77:4433/auth/realms/nobopay_wallet_holder/protocol/openid-connect/token,89,0,23
+1651869037640,25,get id_01600000447,200,OK,Thread Group 1-2,text,true,,968,1925,1,1,http://10.9.0.77:4433/auth/admin/realms/nobopay_wallet_holder/users?username=01600000447,25,0,0
+1651869037667,1,Debug Sampler,200,OK,Thread Group 1-2,text,true,,24080,0,1,1,null,0,0,0
+1651869037668,19,c23a2821-6530-4ca5-af58-a43c1af558d7,204,No Content,Thread Group 1-2,,true,,253,2022,1,1,http://10.9.0.77:4433/auth/admin/realms/nobopay_wallet_holder/users/c23a2821-6530-4ca5-af58-a43c1af558d7,0,0,0

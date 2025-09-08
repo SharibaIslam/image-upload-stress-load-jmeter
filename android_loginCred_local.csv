@@ -1,0 +1,55 @@
+logWallet,androidId,appVersion,deviceVersion,imeiNumber,bankName,otpMobile,deviceNM,deviceVersion,PIN,ppWallet
+016000005054,d3da19309d6e924d,16.0.7,8.1,355539105032575,RBL,01600000505,samsung,SM-M105F,2468,016000005021
+
+
+15-04-20 19:19:09Cash-out successful.
+Agent: 016000005013
+Amt: Tk 500.00
+TXN ID: RB00008687579
+Bal: Tk 52,917.05 
+
+15-04-20 19:19:09Cash-out successful.
+Agent: 016000005013
+Amt: Tk 500.00
+Fee: Tk 9.00
+TXN ID: RB00008687579
+Bal: Tk 52,917.05 
+
+For free Withdraw AD IB txn:
+From account message:
+Cash-out
+Amount:Tk 500.00
+Fee:Tk 0.00
+TXN ID: RB00008687844,FS00013726188
+Current balance:Tk 1,226,838.09
+
+
+For general amount Intra Withdraw:
+1Transaction successful.
+
+Account: 016000005047
+Amount: Tk 1500
+Fee: Tk 15.00
+Balance: Tk 50402.05
+TXN ID: RB00008687689
+Please collect cash from agent. 
+
+Free withdraw(500), 200(0%) rate: Fee=5tk
+1Transaction successful.
+
+Cash-out successful.
+Agent: 016000005013
+Amt: Tk 700.00
+Fee: Tk 0.00
+TXN ID: RB00008687847
+Bal: Tk 1,226,138.09 
+
+After monthly limit exceed for free withdraw(3000), 4000(1%) rate: Fee=40tk
+1Transaction successful.
+
+Account: 016000005047
+Amount: Tk 4000
+Fee: Tk 40.00
+Balance: Tk 42837.05
+TXN ID: RB00008687701
+Please collect cash from agent. 

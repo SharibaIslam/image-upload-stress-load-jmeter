@@ -1,0 +1,146 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (mmap) failed to map 1073741824 bytes for Failed to commit area from 0x00000000c0000000 to 0x0000000100000000 of length 1073741824.
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   The process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (os_windows.cpp:3385), pid=125596, tid=0x0000000000001254
+#
+# JRE version:  (8.0_331-b09) (build )
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (25.331-b09 mixed mode windows-amd64 compressed oops)
+# Failed to write core dump. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000023caec75000):  JavaThread "Unknown thread" [_thread_in_vm, id=4692, stack(0x000000e052000000,0x000000e052100000)]
+
+Stack: [0x000000e052000000,0x000000e052100000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x32fc49]
+V  [jvm.dll+0x2761a2]
+V  [jvm.dll+0x276e4d]
+V  [jvm.dll+0x26d7f5]
+V  [jvm.dll+0x29421e]
+V  [jvm.dll+0x2157c5]
+V  [jvm.dll+0x3b17f7]
+V  [jvm.dll+0x3b15d9]
+V  [jvm.dll+0x3b2ecf]
+V  [jvm.dll+0x3bc82c]
+V  [jvm.dll+0x3bc24d]
+V  [jvm.dll+0x3a149c]
+V  [jvm.dll+0x3a2b8c]
+V  [jvm.dll+0xfb4ee]
+V  [jvm.dll+0xfc924]
+V  [jvm.dll+0x20a887]
+V  [jvm.dll+0x239417]
+V  [jvm.dll+0x162e26]
+C  [java.exe+0x2312]
+C  [java.exe+0x15f54]
+C  [KERNEL32.DLL+0x154e0]
+C  [ntdll.dll+0x485b]
+
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+
+Other Threads:
+
+=>0x0000023caec75000 (exited) JavaThread "Unknown thread" [_thread_in_vm, id=4692, stack(0x000000e052000000,0x000000e052100000)]
+
+VM state:not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x0000023caec722f0] Heap_lock - owner thread: 0x0000023caec75000
+
+heap address: 0x00000000c0000000, size: 1024 MB, Compressed Oops mode: Non-zero based:0x00000000bffff000
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0
+
+GC Heap History (0 events):
+No events
+
+Deoptimization events (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff7773f0000 - 0x00007ff777437000 	C:\Program Files (x86)\Common Files\Oracle\Java\javapath\java.exe
+0x00007fff89320000 - 0x00007fff89529000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007fff880f0000 - 0x00007fff881ad000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007fff86be0000 - 0x00007fff86f5c000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007fff87660000 - 0x00007fff8770e000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007fff87da0000 - 0x00007fff87e43000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007fff87e50000 - 0x00007fff87eee000 	C:\WINDOWS\System32\sechost.dll
+0x00007fff88710000 - 0x00007fff88830000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007fff88270000 - 0x00007fff8841d000 	C:\WINDOWS\System32\USER32.dll
+0x00007fff86880000 - 0x00007fff868a6000 	C:\WINDOWS\System32\win32u.dll
+0x00007fff87c80000 - 0x00007fff87ca9000 	C:\WINDOWS\System32\GDI32.dll
+0x00007fff868b0000 - 0x00007fff869c9000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007fff86b40000 - 0x00007fff86bdd000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007fff87020000 - 0x00007fff87131000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007fff69f70000 - 0x00007fff6a215000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.22000.120_none_9d947278b86cc467\COMCTL32.dll
+0x00007fff87fa0000 - 0x00007fff87fd1000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007fff74c50000 - 0x00007fff74c65000 	C:\Program Files\Java\jre1.8.0_331\bin\vcruntime140.dll
+0x00007fff49640000 - 0x00007fff496db000 	C:\Program Files\Java\jre1.8.0_331\bin\msvcp140.dll
+0x00000000689c0000 - 0x0000000069221000 	C:\Program Files\Java\jre1.8.0_331\bin\server\jvm.dll
+0x00007fff87c70000 - 0x00007fff87c78000 	C:\WINDOWS\System32\PSAPI.DLL
+0x00007fff83710000 - 0x00007fff83743000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007fff7d980000 - 0x00007fff7d98a000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007fff825c0000 - 0x00007fff825c9000 	C:\WINDOWS\SYSTEM32\WSOCK32.dll
+0x00007fff87cb0000 - 0x00007fff87d1f000 	C:\WINDOWS\System32\ws2_32.DLL
+0x00007fff859a0000 - 0x00007fff859b8000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007fff7dbb0000 - 0x00007fff7dbc0000 	C:\Program Files\Java\jre1.8.0_331\bin\verify.dll
+0x00007fff619c0000 - 0x00007fff619eb000 	C:\Program Files\Java\jre1.8.0_331\bin\java.dll
+0x00007fff6c760000 - 0x00007fff6c778000 	C:\Program Files\Java\jre1.8.0_331\bin\zip.dll
+0x00007fff84250000 - 0x00007fff84471000 	C:\WINDOWS\SYSTEM32\dbghelp.dll
+0x00007fff86800000 - 0x00007fff8687f000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+
+VM Arguments:
+jvm_args: -XX:+HeapDumpOnOutOfMemoryError -Xms1g -Xmx1g -XX:MaxMetaspaceSize=256m -XX:+UseG1GC -XX:MaxGCPauseMillis=100 -XX:G1ReservePercent=20 -Djava.security.egd=file:/dev/urandom -Duser.language=en -Duser.region=EN 
+java_command: ApacheJMeter.jar
+java_class_path (initial): ApacheJMeter.jar
+Launcher Type: SUN_STANDARD
+
+Environment Variables:
+JAVA_HOME=C:\Program Files\Java\jdk1.8.0_131
+PATH=C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\ProgramData\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;H:\dev_soft\adb;C:\Program Files\Git\bin;H:\dev_soft\apache-maven-3.8.5\bin;C:\Program Files\WSO2\Enterprise Integrator\6.4.0\\bin;C:\openssl-0.9.8k_X64\bin\openssl;C:\ProgramData\chocolatey\bin;C:\Program Files\Java\jdk1.8.0_321\bin;C:\Program Files\nodejs\;C:\Program Files\Kubernetes\Minikube;;C:\Program Files\Docker\Docker\resources\bin;C:\ProgramData\DockerDesktop\version-bin;C:\Python310;C:\Users\Progoti\AppData\Local\Microsoft\WindowsApps;C:\Program Files (x86)\Sophos\Sophos SSL VPN Client\bin;H:\dev_soft\apache-maven-3.8.5\bin;C:\Users\Progoti\AppData\Local\nvs\;C:\Users\Progoti\AppData\Roaming\npm;C:\flutter\bin;C:\Program Files\Kubernetes\Minikube;
+USERNAME=Progoti
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 140 Stepping 1, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 11 , 64 bit Build 22000 (10.0.22000.708)
+
+CPU:total 8 (initial active 8) (4 cores per cpu, 2 threads per core) family 6 model 140 stepping 1, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, aes, clmul, erms, 3dnowpref, lzcnt, ht, tsc, tscinvbit, bmi1, bmi2, adx
+
+Memory: 4k page, physical 16509728k(3012668k free), swap 27603032k(942260k free)
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (25.331-b09) for windows-amd64 JRE (1.8.0_331-b09), built on Mar 10 2022 03:14:38 by "java_re" with MS VC++ 15.9 (VS2017)
+
+time: Thu Sep 29 12:14:02 2022
+timezone: Bangladesh Standard Time
+elapsed time: 0.028277 seconds (0d 0h 0m 0s)
+

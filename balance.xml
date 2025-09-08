@@ -1,0 +1,2 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1589967560922,127,016314347556,200,,Thread Group 1-1,text,false,Expected to find an object with property ['status'] in path $ but found 'java.lang.Double'. This is not a json object according to the JsonProvider: 'com.jayway.jsonpath.spi.json.JsonSmartJsonProvider'.,149,207,1,1,http://192.168.168.43:7070/proSwAzom/rest/apiv2/switch/get/balance/016314347556,120,0,24

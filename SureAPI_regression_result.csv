@@ -1,0 +1,32 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,Latency,IdleTime,Connect
+1609759725422,923,P2P_rbl,200,OK,Thread Group 1-1,text,true,,1436,370,1,1,923,0,10
+1609759736346,1164,P2P_fsibl,200,OK,Thread Group 1-1,text,true,,1438,372,1,1,1164,0,107
+1609759747510,1220,P2B_rbl,200,OK,Thread Group 1-1,text,true,,1401,392,1,1,1220,0,53
+1609759758733,1059,P2B_fsibl,200,OK,Thread Group 1-1,text,true,,1399,394,1,1,1059,0,54
+1609759769792,59138,cash_out_rbl,200,OK,Thread Group 1-1,text,true,,1467,368,1,1,59129,0,49
+1609759838933,3819,cash_out_fsibl,200,OK,Thread Group 1-1,text,true,,1488,370,1,1,3765,0,52
+1609759852752,1112,Deposit_rbl,200,OK,Thread Group 1-1,text,true,,1109,368,1,1,1112,0,54
+1609759863866,1203,Deposit_fsibl,200,OK,Thread Group 1-1,text,true,,1112,370,1,1,1203,0,10
+1609759875070,1491,A2B_rbl,200,OK,Thread Group 1-1,text,true,,1298,404,1,1,1491,0,52
+1609759886562,1303,A2B_fsibl,200,OK,Thread Group 1-1,text,true,,1305,406,1,1,1303,0,76
+1609759897866,1101,Bulk Disburse_rbl,200,OK,Thread Group 1-1,text,true,,904,539,1,1,1101,0,54
+1609759908966,164,Bulk Disburse_fsibl,200,OK,Thread Group 1-1,text,true,,850,548,1,1,152,0,76
+1609759919130,5596,DO to Agent Cash-In_tb3,200,OK,Thread Group 1-1,text,true,,1090,370,1,1,5596,0,4740
+1609759934727,905,DO to Agent Cash-In_tb4,200,OK,Thread Group 1-1,text,true,,1097,372,1,1,905,0,50
+1609759945633,627,DO Cash-Out_tb3,200,OK,Thread Group 1-1,text,true,,1093,370,1,1,627,0,52
+1609759956260,837,DO Cash-Out_tb4,200,OK,Thread Group 1-1,text,true,,1100,372,1,1,837,0,53
+1609759967099,480,DisToAgent Cash-In_rbl,200,OK,Thread Group 1-1,text,true,,1120,370,1,1,470,0,54
+1609759977579,1046,DisToAgent Cash-In_fsibl,200,OK,Thread Group 1-1,text,true,,1117,372,1,1,1046,0,54
+1609759988628,564,DisToAgent Cash-Out_rbl,200,OK,Thread Group 1-1,text,true,,1123,370,1,1,540,0,56
+1609759999193,561,DisToAgent Cash-Out_fsibl,200,OK,Thread Group 1-1,text,true,,1120,372,1,1,560,0,56
+1609760009757,413,M2M Payment,200,OK,Thread Group 1-1,text,true,,1119,370,1,1,413,0,57
+1609760020171,1317,Merchant Cash-out,200,OK,Thread Group 1-1,text,true,,1112,370,1,1,1317,0,59
+1609760031489,574,Change Status,200,OK,Thread Group 1-1,text,true,,343,353,1,1,574,0,66
+1609760042064,670,Agent Swapping,200,OK,Thread Group 1-1,text,true,,343,352,1,1,670,0,66
+1609760052735,397,PESP disburse,200,OK,Thread Group 1-1,text,true,,959,358,1,1,397,0,52
+1609760063131,195,Get Balance,200,OK,Thread Group 1-1,text,true,,182,237,1,1,194,0,52
+1609760073327,479,bank_cashIn_rbl,200,OK,Thread Group 1-1,text,true,,1012,358,1,1,479,0,53
+1609760083808,1033,bank_cashIn_fsibl,200,OK,Thread Group 1-1,text,true,,1006,360,1,1,1033,0,51
+1609760094842,412,bank_cashOut_rbl,200,OK,Thread Group 1-1,text,true,,1011,357,1,1,412,0,57
+1609760105256,643,bank_cashOut_fsibl,200,OK,Thread Group 1-1,text,true,,1005,359,1,1,643,0,51
+1609760115900,460,bank_cashOut_with_wrong_pin,200,OK,Thread Group 1-1,text,false,"Value expected to match regexp 'INVALID PIN OR SERVER ERROR ', but it did not match: 'PROCESSED'",1011,357,1,1,460,0,52
